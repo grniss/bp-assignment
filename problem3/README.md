@@ -33,6 +33,7 @@ Requiring 1 parameter for initiate
 - rpcUrl: "string" // url of the broadcast API endpoint
 
 The usage of broadcast function required 2 parameters
+```
 {
     "body": {
         "symbol": "string", // Transaction symbol, e.g., BTC
@@ -41,3 +42,4 @@ The usage of broadcast function required 2 parameters
     },
     "callbackFunc": (txHash: string, status: string) => any // Function that receive 2 arguments, txHash and status
 }
+```
