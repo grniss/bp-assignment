@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "axios": "^1.13.2",
+    "tsx": "^4.20.6"
+  }
+}
